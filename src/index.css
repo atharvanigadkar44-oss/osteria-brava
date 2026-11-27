@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0F0B08;
+  --surface: #1A130E;
+  --text: #F5EBDD;
+  --muted: #C9B8A3;
+  --accent: #C8913B;
+  --line: rgba(245, 235, 221, 0.14);
+}
+
+@theme {
+  --color-border: rgba(245, 235, 221, 0.14);
+  --color-card: #1A130E;
+  --color-muted: #261C15;
+  --color-secondary: #32251B;
+  --color-muted-foreground: #C9B8A3;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 18px;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.hero-display {
+  font-family: var(--font-display);
+  font-size: clamp(46px, 13vw, 80px);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 768px) {
+  .hero-display {
+    font-size: clamp(52px, 9vw, 150px);
+    line-height: 0.95;
+  }
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 5vw, 80px);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 44s linear infinite;
+}
+
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+}

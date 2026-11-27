@@ -1,0 +1,6 @@
+{
+  "name": "Osteria Brava",
+  "description": "Wood-fired Italian osteria and cellar in Chicago's West Loop. Seasonal handmade pasta, hearth-roasted meats, and collectible dining experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
