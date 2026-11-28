@@ -186,7 +186,7 @@ export const MagneticButton: React.FC<MagneticButtonProps> = ({
     setOffset({ x: 0, y: 0 });
   };
 
-  const sharedClass = `inline-flex items-center justify-center rounded-[16px] px-7 py-3.5 text-[16px] font-medium whitespace-nowrap shrink-0 transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#C8913B] ${className}`;
+  const sharedClass = `inline-flex h-[48px] md:h-[52px] items-center justify-center rounded-[16px] px-7 text-[16px] font-medium whitespace-nowrap shrink-0 transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#C8913B] ${className}`;
 
   return (
     <motion.div

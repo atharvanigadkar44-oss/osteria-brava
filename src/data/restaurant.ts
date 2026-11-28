@@ -408,7 +408,7 @@ export const SIGNATURE_CARDS: SignatureCardItem[] = [
     caption: 'Hand-cut golden ribbons folded into cultured butter with freshly shaved Alba white truffle.',
     image: '/cards/truffle.jpg',
     alt: 'Collector card of Tajarin pasta nests crowned with shaved white truffle',
-    preset: 'bursts',
+    preset: 'gold',
   },
   {
     id: 'sig-branzino',
@@ -418,7 +418,7 @@ export const SIGNATURE_CARDS: SignatureCardItem[] = [
     caption: 'Whole roasted Mediterranean sea bass blistered with Meyer lemon, caper berries, and wild fennel.',
     image: '/cards/branzino.jpg',
     alt: 'Collector card of whole hearth-roasted Branzino sea bass on dark slate',
-    preset: 'cosmos',
+    preset: 'gold',
   },
 ];
 
